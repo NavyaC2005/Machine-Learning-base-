@@ -14,6 +14,9 @@ Advantages of decision tree
 - handles non-linear data
 
 
+Disadvantages of decision tree
+-becomes overfit most of the scenarios(memorizes train data pattern)
+
 
 What if decision tree fails to capture the patterns ?
 ans: Ensemble methods or Hyperparameter tuning technique
