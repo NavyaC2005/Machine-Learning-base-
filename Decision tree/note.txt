@@ -25,4 +25,4 @@ ans: Ensemble methods or Hyperparameter tuning technique
 
 
 => if decision tree becomes overfit(high variance) then we use bagging technique to reduce the variance.
-=> if decision tree becomes underfit(high bias) then we use boost-------------i-----------+ng technique to reduce the bias.
+=> if decision tree becomes underfit(high bias) then we use boosting technique to reduce the bias.
