@@ -1,0 +1,24 @@
+What is clusturing ?
+it is an unsupervised learning technique and groups the similar patterns.
+
+example:
+ Customer-segmentation
+ Recommendation system
+    -product
+    -movie
+    -food
+
+
+Kmeans :-
+        k - number of clusters
+        means - average
+
+
+What is Kmeans clusturing ?
+    It is a unsupervised learning algorithm which comes under clustering and 
+    groups the similar pattern by using distance formula(Euclidean distance)
+
+
+How it works ?
+    
+      
